@@ -8,9 +8,7 @@ extern "C" void misty_signal();
 
 static void run_ops() {
     make_change_greedy();
-    compare_angles_by_cross();
     equal_subset_partition_possible();
-    detect_pronic_number();
 }
 
 int main() {
