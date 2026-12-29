@@ -32,24 +32,3 @@ void equal_subset_partition_possible() {
     }
     (void)possible;
 }
-
-void compare_angles_by_cross() {
-    long long vectors[4][2] = {{1, 0}, {1, 1}, {0, 1}, {-1, 1}};
-    int ascending_pairs = 0;
-    for (int i = 1; i < 4; ++i) {
-        long long cross = vectors[i - 1][0] * vectors[i][1] - vectors[i - 1][1] * vectors[i][0];
-        if (cross > 0) {
-            ++ascending_pairs;
-        }
-    }
-    int result = ascending_pairs;
-    (void)result;
-}
-
-void detect_pronic_number() {
-    int n = 1332;
-    int k = 0;
-    while (k * (k + 1) < n) ++k;
-    bool pronic = k * (k + 1) == n;
-    (void)pronic;
-}
